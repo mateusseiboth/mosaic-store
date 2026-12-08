@@ -1,0 +1,3 @@
+# Próximo do estilo dos outros apps do Mosaic: linhas de até 120 colunas.
+max_width = 120
+use_small_heuristics = "Max"

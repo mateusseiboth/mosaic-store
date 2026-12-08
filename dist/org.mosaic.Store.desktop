@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Loja
+Name[en]=Store
+Comment=Instale apps do Flathub e veja os apps Android
+Comment[en]=Install apps from Flathub and see Android apps
+Exec=mosaic-store
+Icon=/usr/share/mosaic/qml/Mosaic/Controls/icons/shopping_bag.svg
+Categories=System;PackageManager;
