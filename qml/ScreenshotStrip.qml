@@ -67,6 +67,7 @@ ListView {
                     anchors.centerIn: parent
                     name: strip.glyph || "apps"
                     size: Math.round(parent.height * 0.42)
+                    color: "#ffffff"
                 }
             }
             Text {

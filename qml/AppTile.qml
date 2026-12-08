@@ -2,7 +2,7 @@ import QtQuick
 import Mosaic.Controls
 
 // Bloco quadrado dos destaques: o ícone no centro e o nome embaixo, à
-// esquerda, como os blocos da tela inicial.
+// esquerda, como os blocos da tela inicial. Texto branco sobre a cor.
 Tilt {
     id: tile
 
@@ -26,7 +26,7 @@ Tilt {
         anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: 7 }
         text: tile.app.name || ""
         elide: Text.ElideRight
-        color: Theme.foreground
+        color: "#ffffff"
         font.family: Theme.fontFamily
         font.pixelSize: 13
     }

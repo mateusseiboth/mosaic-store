@@ -36,6 +36,7 @@ Item {
         anchors.centerIn: parent
         name: tile.glyph.length > 0 ? tile.glyph : "apps"
         size: Math.round(tile.size * 0.5)
+        color: "#ffffff"
         visible: image.status !== Image.Ready
     }
 }

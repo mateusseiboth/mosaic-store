@@ -2,7 +2,7 @@ import QtQuick
 import Mosaic.Controls
 
 // O destaque do topo: um bloco largo na cor do app, com o ícone grande, o
-// nome, o resumo e "gratuito".
+// nome, o resumo e "gratuito". Texto branco sobre a cor, nos dois temas.
 Tilt {
     id: hero
 
@@ -35,7 +35,7 @@ Tilt {
             wrapMode: Text.Wrap
             maximumLineCount: 2
             elide: Text.ElideRight
-            color: Theme.foreground
+            color: "#ffffff"
             font.family: Theme.fontFamily
             font.pixelSize: Theme.fontLarge
             font.weight: Font.Light
@@ -46,14 +46,14 @@ Tilt {
             wrapMode: Text.Wrap
             maximumLineCount: 2
             elide: Text.ElideRight
-            color: Theme.foreground
+            color: "#ffffff"
             opacity: 0.85
             font.family: Theme.fontFamily
             font.pixelSize: Theme.fontSmall
         }
         Text {
             text: hero.app ? hero.app.price : ""
-            color: Theme.foreground
+            color: "#ffffff"
             font.family: Theme.fontFamily
             font.pixelSize: Theme.fontSmall
             font.weight: Font.DemiBold
@@ -64,7 +64,7 @@ Tilt {
     Text {
         anchors { left: parent.left; bottom: parent.bottom; margins: 8 }
         text: "em destaque"
-        color: Theme.foreground
+        color: "#ffffff"
         font.family: Theme.fontFamily
         font.pixelSize: 13
     }
